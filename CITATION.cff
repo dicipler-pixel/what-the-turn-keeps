@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the working paper and include the exact commit used for a replay."
+title: "What the Turn Keeps: A sharp half-power test for the Hall response of a thin sheet"
+authors:
+  - family-names: Beasley
+    given-names: Jeromie
+version: "1.0"
+date-released: 2026-12-15
+repository-code: "https://github.com/dicipler-pixel/what-the-turn-keeps"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: manuscript
+  title: "What the Turn Keeps: A sharp half-power test for the Hall response of a thin sheet"
+  authors:
+    - family-names: Beasley
+      given-names: Jeromie
+  year: 2026
+  version: "1.0"
+  url: "https://github.com/dicipler-pixel/what-the-turn-keeps/blob/main/paper/What-the-Turn-Keeps.pdf"

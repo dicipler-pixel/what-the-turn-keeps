@@ -1,0 +1,3 @@
+sign +1   T=16/41   R=25/41   D=40/41   p=16/41 versus 25/41
+sign -1   T=16/41   R=25/41   D=-40/41   p=16/41 versus 25/41
+PASS  Exact counterexample, both signs and boundary controls
